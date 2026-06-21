@@ -8,7 +8,7 @@ Built for the UrbanRoof Applied AI Builder assignment.
 
 ## Demo
 
-> **Live App →** [yourname-ddr-generator.streamlit.app](https://yourname-ddr-generator.streamlit.app/)
+> **Live App →** [urbanroof-ddr-generator](https://urbanroof-ddr-generator.streamlit.app/)
 >
 > **Sample Output →** 👉 **[View the Final Diagnostic Report (PDF)](samples/Final_Diagnostic_Report.pdf)**
 
