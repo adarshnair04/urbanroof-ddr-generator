@@ -1,0 +1,13 @@
+streamlit==1.32.0
+pdf2image==1.17.0
+anthropic>=0.25.0
+reportlab==4.1.0
+pydantic==2.6.3
+pillow==10.2.0
+
+# System dependency (NOT pip installable):
+# Poppler is required by pdf2image.
+# Install with:
+#   Ubuntu/Debian: sudo apt-get install poppler-utils
+#   macOS:         brew install poppler
+#   Windows:       Download from https://github.com/oschwartz10612/poppler-windows
