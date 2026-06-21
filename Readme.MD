@@ -10,7 +10,7 @@ Built for the UrbanRoof Applied AI Builder assignment.
 
 > **Live App →** [yourname-ddr-generator.streamlit.app](https://yourname-ddr-generator.streamlit.app/)
 >
-> **Sample Output →** [`samples/Final_Diagnostic_Report.pdf`](https://claude.ai/chat/samples/Final_Diagnostic_Report.pdf)
+> **Sample Output →** 👉 **[View the Final Diagnostic Report (PDF)](samples/Final_Diagnostic_Report.pdf)**
 
 ---
 
@@ -24,7 +24,6 @@ No manual copy-pasting. No re-reading both documents. One click.
 
 ## Architecture
 
-
 ```mermaid
 graph TD
     classDef input fill:#e1f5fe,stroke:#039be5,stroke-width:2px;
@@ -32,26 +31,25 @@ graph TD
     classDef ai fill:#fff3e0,stroke:#f57c00,stroke-width:2px;
     classDef output fill:#e8f5e9,stroke:#43a047,stroke-width:2px;
 
-    A1[📄 Inspection Text PDF]:::input --> B
-    A2[📸 Thermal Images PDF]:::input --> B
+    A1["📄 Inspection Text PDF"]:::input --> B
+    A2["📸 Thermal Images PDF"]:::input --> B
 
-    B(💻 app.py <br/> Streamlit UI & Orchestrator):::process -->|Temporary Files| C
-  
-    C(⚙️ pdf_processor.py <br/> Base64 Converter):::process -->|Vision Payloads| D
-  
-    D(🧠 llm_client.py <br/> API Handler & Schema Validator):::process -->|Prompt + Images| E
-  
-    E{🤖 Claude 4.6 Sonnet <br/> Multimodal Fusion}:::ai -->|Strict JSON| D
-  
-    D -->|Validated JSON Data| B
-  
-    B -->|JSON + Source PDFs| F
-  
-    F(📝 report_generator.py <br/> PDF Compiler):::process -->|Extracts & Injects Images| G
-  
-    G[📊 Final_Diagnostic_Report.pdf]:::output
+    B("💻 app.py <br/> Streamlit UI & Orchestrator"):::process -->|"Temporary Files"| C
+
+    C("⚙️ pdf_processor.py <br/> Base64 Converter"):::process -->|"Vision Payloads"| D
+
+    D("🧠 llm_client.py <br/> API Handler & Schema Validator"):::process -->|"Prompt + Images"| E
+
+    E{"🤖 Claude 4.6 Sonnet <br/> Multimodal Fusion"}:::ai -->|"Strict JSON"| D
+
+    D -->|"Validated JSON Data"| B
+
+    B -->|"JSON + Source PDFs"| F
+
+    F("📝 report_generator.py <br/> PDF Compiler"):::process -->|"Extracts & Injects Images"| G
+
+    G["📊 Final_Diagnostic_Report.pdf"]:::output
 ```
-
 
 ---
 
